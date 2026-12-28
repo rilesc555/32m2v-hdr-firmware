@@ -1,0 +1,9 @@
+firmware/
+*.bin
+*.BIN
+*.log
+__pycache__/
+*.pyc
+peeks/
+segs_*/
+deflate_resync
